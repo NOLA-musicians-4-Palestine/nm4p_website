@@ -2,9 +2,9 @@
 	display: flex;
 	flex-flow: column nowrap;
 	align-items: center;
-	overflow-y: scroll;
-	overflow-x: hidden;
-	height: 90vh;
+	overflow-y: clip;
+	overflow-x: clip;
+	/* height: 90vh; */
 	width: 90vw;
 	margin: 20px auto;
 
@@ -20,7 +20,7 @@
 
 	.event{
 
-		height: 100%;
+		max-height: 90vh;
 		max-width: 90%;
 		position: relative;
 		.info {
