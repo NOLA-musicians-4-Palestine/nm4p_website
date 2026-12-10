@@ -1,6 +1,6 @@
 calendar_event_submission_form:
   name: Calendar Event Submission Form
-  link: "https://cloud.nm4p.net/apps/forms/s/ajLSpQp2cgCKsGdsQgL9Sd9i"
+  link: "https://cloud.nm4p.net/apps/forms/s/SolidarityCalendarSubmitEvent"
 
 solidarity_statement_form:
   name: Solidarity Statement Form
@@ -8,7 +8,7 @@ solidarity_statement_form:
 
 zeitoun_signup_form:
   name: Krewe of Zeitoun Membership Form
-  link: "https://cloud.nm4p.net/apps/forms/s/k3PDi9zE25s5Ky9FGtdQLDQi"
+  link: "https://cloud.nm4p.net/apps/forms/s/zeitounmembership"
 
 zeitoun_membership_dues_link:
   name: Pay Krewe of Zeitoun Membership Dues
@@ -20,4 +20,4 @@ nm4p_donation_link:
 
 hanoun_booking_form:
   name: Hanoun Booking Form
-  link: "https://cloud.nm4p.net/apps/forms/s/BKEdky5GteG7kjRZooCLC4E9"
+  link: "https://cloud.nm4p.net/apps/forms/s/HanounBooking"
