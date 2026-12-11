@@ -11,3 +11,4 @@ _events/*
 !_events/no-more.md
 assets/images/event_flyers/*
 !assets/images/event_flyers/no-more.png
+.bin/*

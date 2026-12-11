@@ -5,6 +5,12 @@ exclude:
   - assets/images/event_flyers/old/
   - assets/images/Workspace/
   - _events/old/
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - Gemfile.lock.bak
+  - tools/
+  - .bin/
 
 
 collections:
