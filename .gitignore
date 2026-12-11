@@ -10,3 +10,4 @@ tools/service-account-file.json
 _events/*
 !_events/no-more.md
 assets/images/event_flyers/*
+.bin/*
