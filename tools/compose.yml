@@ -2,8 +2,8 @@ services:
   cloud-sync:
     image:  nm4p-cloud-sync:latest
     build:
-	  context: .
-	  dockerfile: Containerfile
+      context: .
+      dockerfile: Containerfile
     working_dir: /workspace
     environment:
       - CALDAV_USERNAME
