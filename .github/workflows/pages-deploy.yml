@@ -78,7 +78,24 @@ jobs:
           -w /workspace \
           -v ${{ github.workspace }}:/workspace \
           ghcr.io/${{ steps.lower.outputs.owner}}/${{ steps.lower.outputs.repo}}/tools:${{ steps.lower.outputs.ref }} \
-          python tools/cloud_sync.py
+          python tools/calendar_sync.py
+
+	  - name: Fetch signatures
+        env:
+          CALDAV_USERNAME: ${{ secrets.CALDAV_USERNAME }}
+          CALDAV_PASSWORD: ${{ secrets.CALDAV_PASSWORD }}
+          CALDAV_URL: ${{ secrets.CALDAV_URL }}
+
+        run: |
+          docker run --rm \
+          -e CALDAV_USERNAME \
+          -e CALDAV_PASSWORD \
+          -e CALDAV_URL \
+          -w /workspace \
+          -v ${{ github.workspace }}:/workspace \
+          ghcr.io/${{ steps.lower.outputs.owner}}/${{ steps.lower.outputs.repo}}/tools:${{ steps.lower.outputs.ref }} \
+          python tools/get_signatures.py
+
 
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1

@@ -88,8 +88,8 @@ def create_post_from_event(event):
 	return post
 
 
-def run():
-	print("Nextcloud Run")
+def populate_solidarity_calendar():
+	print("Connecting to NM4P Cloud to populate the Solidarity Calendar")
 
 	with get_davclient() as client:
 		print("Connecting to NM4P Cloud Server")
@@ -115,4 +115,4 @@ def run():
 
 
 if __name__ == "__main__":
-	run()
+	populate_solidarity_calendar()
