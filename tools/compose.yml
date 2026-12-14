@@ -1,0 +1,28 @@
+services:
+  calendar-sync:
+    image:  nm4p-tools:latest
+    build:
+      context: .
+      dockerfile: Containerfile
+    working_dir: /workspace
+    environment:
+      - CALDAV_USERNAME
+      - CALDAV_PASSWORD
+      - CALDAV_URL
+    volumes:
+      - ..:/workspace
+    command: ["python", "tools/calendar_sync.py"]
+  get-signatures:
+    image:  nm4p-tools:latest
+    build:
+      context: .
+      dockerfile: Containerfile
+    working_dir: /workspace
+    environment:
+      - CALDAV_USERNAME
+      - CALDAV_PASSWORD
+      - CALDAV_URL
+    volumes:
+      - ..:/workspace
+    command: ["python", "tools/get_signatures.py"]
+
