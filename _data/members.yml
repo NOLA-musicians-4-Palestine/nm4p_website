@@ -1,45 +1,91 @@
-- name: Slade Warnken (Drugstore Lipstick)
-- name: Carl Keith (The Tangiers Combo)
-- name: Clementine (Labia Menorah)
-- name: Toren Hardee (Wavering, LSD Clownsystem)
-- name: Zach (Sally Baby's Silver Dollars)
+- name: Slade Warnken
+  stage_name: Drugstore Lipstick
+- name: Carl Keith
+  stage_name: The Tangiers Combo
+- name: Clementine
+  stage_name: Labia Menorah
+- name: Toren Hardee
+  stage_name: Wavering, LSD Clownsystem
+- name: Zach
+  stage_name: Sally Baby's Silver Dollars
 - name: Sariyah Idan
+  stage_name: Sariyah Idan
 - name: Hannah Weckstein
-- name: Aurora Nealand (Aurora Nealand & The Royal Roses, Rory Danger & The Danger Dangers, Aurora Nealands Inquiry Quintet (The IQ), The Monocle Ensemble)
+  stage_name: Hannah Weckstein
+- name: Aurora Nealand
+  stage_name: Aurora Nealand & The Royal Roses, Rory Danger & The Danger Dangers,
+    Aurora Nealands Inquiry Quintet (The IQ), The Monocle Ensemble
 - name: Jake Gold
-- name: Jonathan Solomon (Kumasi)
-- name: Madeline Usher (Swinging Astrid)
-- name: Casey Coleman (Everything Forever)
-- name: Corina Hernandez (Los Güiros)
-- name: Sam Dickey (Read the Sands)
+  stage_name: Jake Gold
+- name: Jonathan Solomon
+  stage_name: Kumasi
+- name: Madeline Usher
+  stage_name: Swinging Astrid
+- name: Casey Coleman
+  stage_name: Everything Forever
+- name: Corina Hernandez
+  stage_name: "Los G\xFCiros"
+- name: Sam Dickey
+  stage_name: Read the Sands
 - name: sari jordan
-- name: Pasha Frymire (Hobo Gadget Junk Band / Badger The Clown)
-- name: Byron Asher (Basher)
+  stage_name: sari jordan
+- name: Pasha Frymire
+  stage_name: Hobo Gadget Junk Band, Badger The Clown
+- name: Byron Asher
+  stage_name: Basher
 - name: Miriam Hacksaw
-- name: Ashley Hooper (The Crybabies)
-- name: Will (Dirty Rotten Vipers)
-- name: Rye Oommen (Lapis, Blowgun)
-- name: David Symons (David C. Symons)
-- name: Gabriel Case (Conjunto Tierra Linda)
-- name: Robin (Robin Rapuzzi’s Glo Worm Trio)
+  stage_name: Miriam Hacksaw
+- name: Ashley Hooper
+  stage_name: The Crybabies
+- name: Will
+  stage_name: Dirty Rotten Vipers
+- name: Rye Oommen
+  stage_name: Lapis, Blowgun
+- name: David Symons
+  stage_name: David C. Symons
+- name: Gabriel Case
+  stage_name: Conjunto Tierra Linda
+- name: Robin
+  stage_name: "Robin Rapuzzi\u2019s Glo Worm Trio"
 - name: Peter Gustafson
-- name: Carl Patrick (Sirocco Brass)
-- name: Bernardo McLaughlin (@SoapboxChoir)
-- name: Spencer Nessel (Burnt Sugar)
+  stage_name: Peter Gustafson
+- name: Carl Patrick
+  stage_name: Sirocco Brass
+- name: Bernardo McLaughlin
+  stage_name: Soapbox Choir
+- name: Spencer Nessel
+  stage_name: Burnt Sugar
 - name: Anna Helms
-- name: Cypress Atlas (cypriestess)
+  stage_name: Anna Helms
+- name: Cypress Atlas
+  stage_name: cypriestess
 - name: Chris Acker
+  stage_name: Chris Acker
 - name: Sabine McCalla
-- name: Maxwell Apra (Maxwell Apra Trio)
-- name: Kat McLaughlin (Kat Kiley)
+  stage_name: Sabine McCalla
+- name: Maxwell Apra
+  stage_name: Maxwell Apra Trio
+- name: Kat McLaughlin
+  stage_name: Kat Kiley
 - name: Megan Dwyer
-- name: Steve Gilliland (GillaWatts)
-- name: Daniel Bernstein (Hallucenojams, Decaturadio, Don't Make Trouble)
-- name: Simon Moushabeck (Mazaj Trio, Gitkin, Panorama Jazz Band, Wits End Brass Band)
-- name: Oak (Organelle)
-- name: Sasha Masakowski (Sasha Masakowski, Tra$h Magnolia)
-- name: Marie-Isabelle Pautz (T Marie and Bayou Juju)
-- name: Paris Achenbach (Paris)
-- name: Ben / Bruisey (Bruisey Peets)
-- name: Effie Michot & Hannah Pepper (Pepper ‘n Michot)
-- name: Lou Carrig (Trendafilka)
+  stage_name: Megan Dwyer
+- name: Steve Gilliland
+  stage_name: GillaWatts
+- name: Daniel Bernstein
+  stage_name: Hallucenojams, Decaturadio, Don't Make Trouble
+- name: Simon Moushabeck
+  stage_name: Mazaj Trio, Gitkin, Panorama Jazz Band, Wits End Brass Band
+- name: Oak
+  stage_name: Organelle
+- name: Sasha Masakowski
+  stage_name: Sasha Masakowski, Tra$h Magnolia
+- name: Marie-Isabelle Pautz
+  stage_name: T Marie and Bayou Juju
+- name: Paris Achenbach
+  stage_name: Paris
+- name: Ben / Bruisey
+  stage_name: Bruisey Peets
+- name: Effie Michot & Hannah Pepper
+  stage_name: "Pepper \u2018n Michot"
+- name: Lou Carrig
+  stage_name: Trendafilka
