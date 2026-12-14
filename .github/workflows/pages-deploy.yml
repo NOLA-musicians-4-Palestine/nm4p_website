@@ -80,7 +80,7 @@ jobs:
           ghcr.io/${{ steps.lower.outputs.owner}}/${{ steps.lower.outputs.repo}}/tools:${{ steps.lower.outputs.ref }} \
           python tools/calendar_sync.py
 
-	  - name: Fetch signatures
+      - name: Fetch signatures
         env:
           CALDAV_USERNAME: ${{ secrets.CALDAV_USERNAME }}
           CALDAV_PASSWORD: ${{ secrets.CALDAV_PASSWORD }}
