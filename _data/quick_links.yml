@@ -1,13 +1,13 @@
 calendar_event_submission_form:
-  name: Calendar Event Submission Form
+  name: Submit an event to the Solidarity Calendar
   link: "https://cloud.nm4p.net/apps/forms/s/SolidarityCalendarSubmitEvent"
 
 solidarity_statement_form:
-  name: Solidarity Statement Form
+  name: Sign the Solidarity Statement
   link: "https://cloud.nm4p.net/apps/forms/s/NM4PSolidarityStatement"
 
 zeitoun_signup_form:
-  name: Krewe of Zeitoun Membership Form
+  name: Become a Member of the Krewe of Zeitoun
   link: "https://cloud.nm4p.net/apps/forms/s/zeitounmembership"
 
 zeitoun_membership_dues_link:
@@ -21,3 +21,6 @@ nm4p_donation_link:
 hanoun_booking_form:
   name: Hanoun Booking Form
   link: "https://cloud.nm4p.net/apps/forms/s/HanounBooking"
+hanoun_album:
+  name: Hanoun Album
+  link: "https://hanounbrassband.bandcamp.com/album/from-new-orleans-to-palestine"

@@ -4,14 +4,27 @@ description:  Hanoun Brass Band, the New Orleans brass band of NOLA Musicians fo
 layout: band
 ---
 
-## [We Released An Album!]({{"from_new_orleans_to_palestine.html" | relative_url}})
+<div class="olive-pattern-bg">
+    <h2>Hanoun Brass Band</h2>
+</div>
+
+
+Hanoun Brass Band is the project that started New Orleans Musicians for Palestine at the start of Carnival in 2024.
+It's a community brass band that serves to energize protests, and as our primary vehicle for bringing Palestinian solidarity to the streets during Mardi Gras and festival season.
+We play Palestinian folk music, popular Arabic music, and protest music from around the world.
+
+The name, “Hanoun” is the Palestinian word for the indigenous poppy flower (حنون). With its bright red petals, green stem and leaves, and black and white accents that are reminiscent of the colors of the Palestinian flag, this flower has become an enduring symbol for Palestinian national identity, and Palestinians who have been martyred by Israel.
+
+In November of 2025 we released an album:
+[Hanoun Brass Band: from New Orleans to Palestine](https://hanounbrassband.bandcamp.com/album/from-new-orleans-to-palestine).
+All proceeds from the digital, vinyl and merch sales from the album are supporting the [Gaza Birds Singing](www.songsfromtherubble.com)
+
+<div class="olive-pattern-bg">
+    <h2>Repertoire</h2>
+</div>
 
 <h3>📥 <a href="{{ "/charts.html" | relative_url }}">Build your chart book</a></h3>
 <p>Choose your part/transposition and download all your charts as a PDF.</p>
-
-<div class="olive-pattern-bg">
-    <h2>Rep List</h2>
-</div>
 
 ### Current Rep
 
