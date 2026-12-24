@@ -5,8 +5,8 @@ on:
   workflow_dispatch:
   # on a schedule
   schedule:
-    # Runs once an hour
-    - cron: '0 * * * *'
+    # Runs at 4am every day
+    - cron: '0 4 * * *'
   # on pushes to the 'live' branch
   push:
     branches:
