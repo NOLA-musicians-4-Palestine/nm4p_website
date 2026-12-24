@@ -17,7 +17,7 @@ The name, “Hanoun” is the Palestinian word for the indigenous poppy flower (
 
 In November of 2025 we released an album:
 [Hanoun Brass Band: from New Orleans to Palestine](https://hanounbrassband.bandcamp.com/album/from-new-orleans-to-palestine).
-All proceeds from the digital, vinyl and merch sales from the album are supporting the [Gaza Birds Singing](www.songsfromtherubble.com)
+All proceeds from the digital, vinyl and merch sales from the album are supporting the [Gaza Birds Singing](https://www.songsfromtherubble.com)
 
 <div class="olive-pattern-bg">
     <h2>Repertoire</h2>
